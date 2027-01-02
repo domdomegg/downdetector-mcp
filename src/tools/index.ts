@@ -6,7 +6,7 @@ export type ToolModule = {
 		name: string;
 		description: string;
 	};
-	schema: z.AnyZodObject;
+	schema: z.ZodObject;
 	handler: (args: any) => Promise<{content: {type: 'text'; text: string}[]}>;
 };
 
